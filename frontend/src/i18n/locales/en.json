@@ -1,0 +1,180 @@
+{
+  "appName": "Smart Farm Market Link",
+  "tagline": "SIH26132 • Strengthening Market Linkages & Price Discovery",
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "marketPrices": "Market Prices",
+    "nearbyMarkets": "Nearby Markets",
+    "marketplace": "Marketplace",
+    "transport": "Transport Estimator",
+    "recommendations": "Best Market",
+    "trends": "Price Trends",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "badge": "Smart India Hackathon • SIH26132",
+    "headline": "Helping Farmers Find Better Markets and Better Prices",
+    "description": "Compare agricultural market prices, discover nearby markets, calculate transportation costs and connect directly with buyers.",
+    "exploreMarkets": "Explore Markets",
+    "getStarted": "Get Started"
+  },
+  "stats": {
+    "disclaimer": "Sample / Illustrative Platform Targets (Not Verified Live Totals)",
+    "marketsLabel": "Target Mandis & Rythu Bazars",
+    "cropsLabel": "Core Indian Crops Tracked",
+    "languagesLabel": "Farmer-Friendly Languages",
+    "directLabel": "Zero-Middleman Direct Requests"
+  },
+  "landing": {
+    "aboutTitle": "Empowering Indian Farmers with Transparent Price Discovery",
+    "aboutBody": "Small and marginal farmers often sell at their farm gate without knowing modal prices at nearby APMCs or how transport fees affect net profit. Smart Farm Market Link brings verified market data, OpenStreetMap mandi discovery, realistic transport cost estimation, and direct buyer connections into one simple bilingual platform.",
+    "featuresTitle": "Built for Real Agricultural Decisions",
+    "howTitle": "How Smart Farm Market Link Works",
+    "steps": [
+      {
+        "title": "1. Compare Verified Mandi Prices",
+        "desc": "Check minimum, maximum, and modal rates in ₹/quintal with clear source verification tags."
+      },
+      {
+        "title": "2. Estimate Transport & Net Return",
+        "desc": "Calculate distance, vehicle trips, and haulage fees to find the market with the highest net return."
+      },
+      {
+        "title": "3. List Produce & Connect Directly",
+        "desc": "Publish crop listings with photos, receive buyer offers, chat directly, and set verified price alerts."
+      }
+    ],
+    "contactTitle": "Contact & Support",
+    "contactSubtitle": "Have questions about mandi onboarding, AGMARKNET API integration, or buyer verification?"
+  },
+  "auth": {
+    "loginTitle": "Sign In to Smart Farm Market Link",
+    "farmerTab": "Farmer",
+    "buyerTab": "Buyer",
+    "adminTab": "Administrator",
+    "email": "Email Address",
+    "password": "Password",
+    "mobile": "Mobile Number",
+    "fullName": "Full Name",
+    "businessName": "Business or Buyer Name",
+    "state": "State",
+    "district": "District",
+    "village": "Village",
+    "language": "Preferred Language",
+    "buyerType": "Buyer Type",
+    "registerFarmer": "Farmer Registration",
+    "registerBuyer": "Buyer Registration",
+    "adminNote": "Administrator accounts cannot be publicly registered. They are provisioned securely via backend administration.",
+    "signIn": "Sign In",
+    "createAccount": "Create Account"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "reset": "Reset",
+    "rupeePerQuintal": "₹ / Quintal",
+    "kg": "kg",
+    "quintals": "Quintals",
+    "verifiedOfficial": "Official AGMARKNET",
+    "verifiedAdmin": "Admin Verified",
+    "pendingVerification": "Pending Verification (Unverified)",
+    "dataUnavailableTitle": "Verified Market Price Data Currently Unavailable",
+    "noResults": "No records found matching your filters."
+  },
+  "marketPrices": {
+    "description": "Compare minimum, maximum, and modal mandi prices in ₹/quintal with clear verification provenance.",
+    "submitReport": "Submit Local Mandi Price Report",
+    "allCrops": "All Crops",
+    "statePlaceholder": "State (e.g. Andhra Pradesh)",
+    "districtPlaceholder": "District (e.g. Guntur)",
+    "marketPlaceholder": "Market name",
+    "includeUnverified": "Include Pending Unverified",
+    "compare": "Compare",
+    "fetchOfficial": "Fetch official AGMARKNET prices",
+    "fetchingOfficial": "Fetching official AGMARKNET prices…",
+    "loadError": "Could not load market prices. Please try again.",
+    "submitHeading": "Submit Mandi Price Report (Requires Admin Verification)",
+    "minPricePlaceholder": "Min ₹/quintal",
+    "maxPricePlaceholder": "Max ₹/quintal",
+    "modalPricePlaceholder": "Modal ₹/quintal",
+    "submitForVerification": "Submit for Admin Verification",
+    "submitSuccess": "Submitted successfully! The record is pending Administrator verification.",
+    "submitError": "Could not submit the mandi price report.",
+    "noDataHelp": "No verified market prices match your filters. Configure DATA_GOV_IN_API_KEY for live AGMARKNET prices, or add and verify prices in the Admin Console.",
+    "cropColumn": "Crop",
+    "marketLocationColumn": "Market & Location",
+    "minColumn": "Min (₹/q)",
+    "modalColumn": "Modal (₹/q)",
+    "maxColumn": "Max (₹/q)",
+    "dateColumn": "Price Date / Last Updated",
+    "sourceColumn": "Source & Verification",
+    "priceDateLabel": "Price date:",
+    "lastUpdatedLabel": "Last updated:",
+    "loadMore": "Load more prices",
+    "status": {
+      "configured": "AGMARKNET is configured. Select Fetch official AGMARKNET prices to request live data. Stored prices remain available.",
+      "notConfigured": "Live AGMARKNET prices are not configured. Showing stored verified, submitted, and clearly labeled imported CSV prices; no synthetic prices are generated.",
+      "connectionError": "Could not reach data.gov.in. Existing stored prices remain available; try again later.",
+      "httpError": "data.gov.in returned HTTP {http_status}. Existing stored prices remain available.",
+      "invalidResponse": "data.gov.in returned a response that could not be read as price data. Existing stored prices remain available.",
+      "noRecords": "The official feed returned no usable price records for these filters. Existing stored prices remain available.",
+      "recordsAvailable": "The official feed returned {record_count} usable price record(s).",
+      "unknown": "AGMARKNET status is unavailable. Existing stored prices remain available."
+    }
+  },
+  "admin": {
+    "title": "Administrator Governance Console",
+    "farmers": "Registered Farmers",
+    "buyers": "Registered Buyers",
+    "listings": "Crop Listings",
+    "requests": "Purchase Requests",
+    "verifyPrices": "Price Verification & Audit Trail",
+    "manageMarkets": "Markets Management",
+    "manageCrops": "Crops Management",
+    "manageUsers": "User Management",
+    "reports": "Reports & Complaints",
+    "agmarknet": {
+      "syncButton": "Sync AGMARKNET Official Feed",
+      "syncing": "Syncing AGMARKNET…",
+      "syncRequestFailed": "The AGMARKNET sync request failed.",
+      "syncComplete": "AGMARKNET sync completed: saved {synced} of {fetched} usable live records to active registered markets.",
+      "syncPartial": "AGMARKNET sync saved {synced} of {fetched} records. Skipped {unmatched_market_count} with no active market match and {missing_price_date_count} without a source price date.",
+      "noMarketMatches": "Received {fetched} official records, but none matched an active registered market. No prices were saved.",
+      "noSyncableRecords": "Received {fetched} official records, but none had a valid source arrival date. No prices were saved.",
+      "syncSkipped": "Received {fetched} official records, but none could be saved: {unmatched_market_count} had no active market match and {missing_price_date_count} had no source price date."
+    }
+  },
+  "farmer": {
+    "welcome": "Welcome back",
+    "myListings": "My Crop Listings",
+    "addListing": "Add Crop Listing",
+    "interestedBuyers": "Interested Buyers",
+    "priceAlerts": "Price Alerts",
+    "messages": "Messages",
+    "profileLocation": "Farm Location & Profile",
+    "accept": "Accept Offer",
+    "reject": "Reject Offer"
+  },
+  "buyer": {
+    "welcome": "Buyer Workspace",
+    "browseCrops": "Search Available Crops",
+    "myRequests": "My Purchase Requests",
+    "sendRequest": "Send Purchase Request",
+    "offeredPrice": "Offered Price (₹/quintal)",
+    "requiredQty": "Required Quantity (kg)",
+    "messages": "Chat with Farmers"
+  }
+}

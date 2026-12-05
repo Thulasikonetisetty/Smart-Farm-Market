@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Inter", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+    background-color: #f7f9f5;
+    color: #1c1917;
+  }
+}
+
+html:lang(te) body {
+  font-family: "Noto Sans Telugu", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.leaflet-container {
+  z-index: 1;
+  border-radius: 0.75rem;
+}
